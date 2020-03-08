@@ -19,7 +19,8 @@ Also, developers could propose to update the protocol independently if the new i
 With these in mind, let's get to know the participants of the Tezos blockchain.  
 
 ## Participants
-About **developers** and their benefit from the platform, I have stated above. 
+About **developers** and their benefit from the platform, I have stated above.
+ 
 Then the most important “player” is **a baker** (network validator). To become a baker you just need to have a computer or device that will connect to the Tezos interface; you will need to run a node. And in a couple of seconds, you have to run 3 programs: Tezos-baker, Tezos-endorser, and Tezos-accuser. That’s how it simple. 
 
 However, if you want to participate in the community and make some rewards from this, you need to “work”.
